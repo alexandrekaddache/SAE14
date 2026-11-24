@@ -1,0 +1,572 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- This is a WordPress eXtended RSS (WXR) file generated for Alexandre Kaddache - SAÉ 1.4 -->
+<rss version="2.0"
+	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:wp="http://wordpress.org/export/1.2/"
+>
+
+<channel>
+	<title>Alexandre Kaddache</title>
+	<link>https://alexkla1.wordpress.com</link>
+	<description>Étudiant en 1re année de BUT Réseaux &amp; Télécommunications — IUT de Créteil-Vitry (UPEC)</description>
+	<pubDate>Mon, 24 Nov 2026 14:00:00 +0000</pubDate>
+	<language>fr-FR</language>
+	<wp:wxr_version>1.2</wp:wxr_version>
+	<wp:base_site_url>http://wordpress.com/</wp:base_site_url>
+	<wp:base_blog_url>https://alexkla1.wordpress.com</wp:base_blog_url>
+
+	<wp:author>
+		<wp:author_id>1</wp:author_id>
+		<wp:author_login><![CDATA[alexandre]]></wp:author_login>
+		<wp:author_email><![CDATA[alexandre@kaddache.com]]></wp:author_email>
+		<wp:author_display_name><![CDATA[Alexandre Kaddache]]></wp:author_display_name>
+		<wp:author_first_name><![CDATA[Alexandre]]></wp:author_first_name>
+		<wp:author_last_name><![CDATA[Kaddache]]></wp:author_last_name>
+	</wp:author>
+
+	<!-- CATÉGORIES (Conforme slide 43) -->
+	<wp:category>
+		<wp:term_id>1</wp:term_id>
+		<wp:category_nicename><![CDATA[formation-rt]]></wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[Formation R&T]]></wp:cat_name>
+	</wp:category>
+	<wp:category>
+		<wp:term_id>2</wp:term_id>
+		<wp:category_nicename><![CDATA[systemes-reseaux]]></wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[Systèmes & Réseaux]]></wp:cat_name>
+	</wp:category>
+	<wp:category>
+		<wp:term_id>3</wp:term_id>
+		<wp:category_nicename><![CDATA[projets]]></wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[Projets]]></wp:cat_name>
+	</wp:category>
+
+	<!-- ÉTIQUETTES / TAGS (Conforme slide 43) -->
+	<wp:tag>
+		<wp:term_id>101</wp:term_id>
+		<wp:tag_slug><![CDATA[but-rt]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[BUT RT]]></wp:tag_name>
+	</wp:tag>
+	<wp:tag>
+		<wp:term_id>102</wp:term_id>
+		<wp:tag_slug><![CDATA[upec]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[UPEC]]></wp:tag_name>
+	</wp:tag>
+	<wp:tag>
+		<wp:term_id>103</wp:term_id>
+		<wp:tag_slug><![CDATA[formation-rt]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[Formation RT]]></wp:tag_name>
+	</wp:tag>
+	<wp:tag>
+		<wp:term_id>104</wp:term_id>
+		<wp:tag_slug><![CDATA[linux]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[Linux]]></wp:tag_name>
+	</wp:tag>
+	<wp:tag>
+		<wp:term_id>105</wp:term_id>
+		<wp:tag_slug><![CDATA[apache]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[Apache]]></wp:tag_name>
+	</wp:tag>
+	<wp:tag>
+		<wp:term_id>106</wp:term_id>
+		<wp:tag_slug><![CDATA[homelab]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[Homelab]]></wp:tag_name>
+	</wp:tag>
+	<wp:tag>
+		<wp:term_id>107</wp:term_id>
+		<wp:tag_slug><![CDATA[saas]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[SaaS]]></wp:tag_name>
+	</wp:tag>
+
+	<!-- PAGE 1 : ACCUEIL -->
+	<item>
+		<title>Accueil</title>
+		<link>https://alexkla1.wordpress.com/</link>
+		<pubDate>Fri, 20 Nov 2026 10:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[alexandre]]></dc:creator>
+		<guid isPermaLink="false">https://alexkla1.wordpress.com/?page_id=10</guid>
+		<description></description>
+		<content:encoded><![CDATA[
+<!-- wp:group {"style":{"border":{"left":{"width":"8px"}},"spacing":{"padding":{"left":"var:preset|spacing|40"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group" style="border-left-width:8px;padding-left:var(--wp--preset--spacing--40)">
+<!-- wp:heading {"level":1} -->
+<h1 class="wp-block-heading">Alexandre Kaddache — Étudiant en Réseaux &amp; Télécommunications</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Bienvenue sur mon espace professionnel en ligne. Aujourd’hui, dans les métiers de l’informatique, des réseaux et des télécommunications, maîtriser son identité numérique est indispensable : ce site me permet de présenter concrètement mon parcours, mes compétences techniques et mes réalisations.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Actuellement en <strong>1re année de BUT Réseaux &amp; Télécommunications (R&amp;T)</strong> à l’IUT de Créteil-Vitry (UPEC), je développe en parallèle une activité indépendante d'édition logicielle (<strong>EasyBook Solutions</strong>, application SaaS B2B de réservation en ligne avec 4 clients professionnels signés) et de création de sites web professionnels hébergés sous Apache/Linux.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Mon objectif professionnel :</strong> Intégrer une entreprise en <strong>alternance dès la 2e année du BUT R&amp;T</strong> en administration systèmes et réseaux, infrastructure cloud ou télécoms.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:columns -->
+<div class="wp-block-columns">
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Explorer mes réalisations</h3>
+<!-- /wp:heading -->
+<!-- wp:list -->
+<ul class="wp-block-list">
+<li>Découvrir mes <a href="https://alexkla1.wordpress.com/?page_id=15">compétences techniques</a></li>
+<li>Consulter mes <a href="https://alexkla1.wordpress.com/?page_id=13">projets &amp; réalisations</a></li>
+<li>Voir mon <a href="https://alexkla1.wordpress.com/?page_id=12">CV interactif</a></li>
+</ul>
+<!-- /wp:list -->
+</div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Articles récents</h3>
+<!-- /wp:heading -->
+<!-- wp:latest-posts {"postsToShow":2,"displayPostDate":true} /-->
+</div>
+<!-- /wp:column -->
+</div>
+<!-- /wp:columns -->
+]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>10</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-20 10:00:00]]></wp:post_date>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_status><![CDATA[publish]]></wp:post_status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:post_name><![CDATA[accueil]]></wp:post_name>
+	</item>
+
+	<!-- PAGE 2 : À PROPOS (avec section anglaise, vidéo placeholder, bouton CV) -->
+	<item>
+		<title>À propos</title>
+		<link>https://alexkla1.wordpress.com/a-propos/</link>
+		<pubDate>Fri, 20 Nov 2026 10:15:00 +0000</pubDate>
+		<dc:creator><![CDATA[alexandre]]></dc:creator>
+		<guid isPermaLink="false">https://alexkla1.wordpress.com/?page_id=11</guid>
+		<description></description>
+		<content:encoded><![CDATA[
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Qui suis-je ?</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Ce qui m’anime dans l’informatique, c’est <strong>l’envers du décor</strong> : comprendre la façon dont les paquets transitent sur les réseaux, comment administrer et durcir des serveurs Linux pour garantir leur disponibilité, et comment concevoir des architectures fiables.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Mon parcours et mon activité parallèle</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Baigné dès l’enfance dans le monde de l’informatique avec un père travaillant dans l’IT, j’ai très tôt monté des <strong>homelabs à la maison</strong> pour le streaming multimédia (Plex), le stockage centralisé et le partage de fichiers sur réseau local.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Cette passion m’a conduit à créer <strong>EasyBook Solutions</strong>, une plateforme SaaS B2B de réservation en ligne pour les commerces locaux. J’y maîtrise l’ensemble de la chaîne technique : développement front-end, gestion de versions sous Git/GitHub, builds statiques et déploiement en production sur serveur web Apache sous Linux (gestion des droits, DNS, certificats SSL, HTTPS).</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Mes objectifs professionnels</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Actuellement en 1re année de BUT Réseaux &amp; Télécommunications à l'IUT de Créteil-Vitry (UPEC), mon objectif est de valider cette première année avec d'excellents résultats, puis d’intégrer une entreprise en <strong>alternance dès la 2e année</strong> en tant qu'administrateur systèmes &amp; réseaux ou ingénieur d'infrastructure cloud.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Mes centres d’intérêt</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p><strong>Centres d’intérêt professionnels :</strong> L’automatisation des déploiements, l’administration système Linux, l’hébergement web haute performance, les protocoles réseau et la cybersécurité opérationnelle.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><strong>Centres d’intérêt personnels :</strong> Pratiquant assidu de <strong>musculation, street workout et lutte</strong> plusieurs fois par semaine. Ces disciplines m'apportent rigueur, discipline et goût du dépassement de soi au quotidien.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">About Me (English Section)</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Having lived in <strong>Miami, United States for one full year</strong>, I am completely bilingual in French and English. My passion for computing started during childhood through my father's career in IT. I began by building personal home servers for media streaming and local network file sharing under Linux.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Today, alongside my studies in Network &amp; Telecommunications at UPEC, I run an independent software business called <strong>EasyBook Solutions</strong>. I manage the full technical lifecycle: from Git version control and frontend integration to Linux web server deployment (Apache, Nginx, DNS records, SSL certificates). My ambition is to validate my 1st year of BUT R&amp;T, complete an international academic exchange program, and join a company as a <strong>Network &amp; Systems Apprentice</strong> starting in year 2.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Vidéo de présentation (3 minutes)</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Conformément aux modalités d'évaluation de la SAÉ 1.4, voici ma vidéo de présentation (motivations, parcours et objectifs d'alternance) :</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><em>La vidéo de présentation sera intégrée ici après son enregistrement et sa publication.</em></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Téléchargement du CV</h2>
+<!-- /wp:heading -->
+<!-- wp:file {"href":"CV-Alexandre-KADDACHE.pdf","displayPreview":false} -->
+<div class="wp-block-file"><a href="CV-Alexandre-KADDACHE.pdf">Télécharger mon CV (PDF)</a><a href="CV-Alexandre-KADDACHE.pdf" class="wp-block-file__button wp-element-button" download>Télécharger</a></div>
+<!-- /wp:file -->
+]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>11</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-20 10:15:00]]></wp:post_date>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_status><![CDATA[publish]]></wp:post_status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:post_name><![CDATA[a-propos]]></wp:post_name>
+	</item>
+
+	<!-- PAGE 3 : CV INTERACTIF -->
+	<item>
+		<title>CV Numérique</title>
+		<link>https://alexkla1.wordpress.com/cv/</link>
+		<pubDate>Fri, 20 Nov 2026 10:30:00 +0000</pubDate>
+		<dc:creator><![CDATA[alexandre]]></dc:creator>
+		<guid isPermaLink="false">https://alexkla1.wordpress.com/?page_id=12</guid>
+		<description></description>
+		<content:encoded><![CDATA[
+<!-- wp:paragraph -->
+<p><strong>Alexandre Kaddache</strong> — 06 70 03 89 44 | alexandre@kaddache.com | Permis B (Véhiculé)<br><strong>Recherche d’alternance en Réseaux &amp; Télécommunications (Rentrée 2027)</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Formations</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p><strong>BUT Réseaux &amp; Télécommunications (En cours : 2026 – 2029)</strong><br>IUT de Créteil-Vitry — Université Paris-Est Créteil (UPEC)</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><strong>Baccalauréat Général — Admis Mention Bien (2023 – 2026)</strong><br>Lycée Fénelon (Paris) — Spécialités Mathématiques et Physique-Chimie</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Expériences Professionnelles</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p><strong>Fondateur &amp; Développeur SaaS B2B — EasyBook Solutions (Juin 2025 – En cours)</strong><br>Paris, France<br>
+• Conception d’une plateforme de réservation en ligne SaaS B2B spécialisée pour 120+ Escape Games Apéro en France (4 clients professionnels sous contrat).<br>
+• Utilisation d'outils modernes et automatisations (Lovable, Claude, Codex, n8n, Stripe).<br>
+• Administration d’une infrastructure de 4+ projets web hébergés sous Nginx/Apache sur Linux, gestion des adresses IP, DNS et certificats SSL.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><strong>Stagiaire, Pôle Informatique &amp; Infrastructure — Wonderbox (Juillet-Août 2023 &amp; 2024)</strong><br>Paris, France<br>
+• Déploiement et configuration du matériel : installation de +50 PC portables via BIOS et Windows Pro, paramétrage de 20+ téléphones mobiles professionnels.<br>
+• Diagnostic, analyse et résolution d'une vingtaine de tickets internes relatifs aux bases de données, commutateurs (switchs) et serveurs locaux.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Compétences Techniques</h2>
+<!-- /wp:heading -->
+<!-- wp:list -->
+<ul class="wp-block-list">
+<li><strong>Réseaux :</strong> Ethernet, Routage &amp; Commutation, Pare-feu, Configuration Switchs &amp; Routeurs, Modèle OSI, IPv4/IPv6.</li>
+<li><strong>Systèmes &amp; Infra :</strong> Linux (Debian, Ubuntu), BIOS, Virtualisation, Serveurs web Apache &amp; Nginx, Bash, Git/GitHub, DNS.</li>
+<li><strong>Langues :</strong> Anglais Bilingue (1 an à Miami), Allemand B1, Français langue maternelle.</li>
+</ul>
+<!-- /wp:list -->
+
+<!-- wp:file {"href":"CV-Alexandre-KADDACHE.pdf"} -->
+<div class="wp-block-file"><a href="CV-Alexandre-KADDACHE.pdf">Télécharger mon CV complet (PDF)</a><a href="CV-Alexandre-KADDACHE.pdf" class="wp-block-file__button wp-element-button" download>Télécharger</a></div>
+<!-- /wp:file -->
+]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>12</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-20 10:30:00]]></wp:post_date>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_status><![CDATA[publish]]></wp:post_status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:post_name><![CDATA[cv]]></wp:post_name>
+	</item>
+
+	<!-- PAGE 4 : PROJETS (Page Parente - Slide 46) -->
+	<item>
+		<title>Projets</title>
+		<link>https://alexkla1.wordpress.com/projets/</link>
+		<pubDate>Fri, 20 Nov 2026 10:45:00 +0000</pubDate>
+		<dc:creator><![CDATA[alexandre]]></dc:creator>
+		<guid isPermaLink="false">https://alexkla1.wordpress.com/?page_id=13</guid>
+		<description></description>
+		<content:encoded><![CDATA[
+<!-- wp:paragraph -->
+<p>Voici un aperçu de mes principaux projets techniques, personnels et professionnels :</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">1. EasyBook Solutions (SaaS B2B de réservation)</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Plateforme logicielle de réservation en ligne dédiée aux commerces de loisirs locaux avec gestion des stocks de matériel physique, cautions en ligne et règles logistiques complexes. <a href="https://alexkla1.wordpress.com/?page_id=14">Consulter la page dédiée au projet EasyBook &rarr;</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">2. Homelab &amp; Serveur Média sous Linux</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Mise en place d'un serveur domestique sous Debian pour le streaming vidéo (Plex), le stockage centralisé et le partage de fichiers sur réseau local en NFS et Samba.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">3. Déploiement d'infrastructure et support IT chez Wonderbox</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Déploiement de 50+ ordinateurs professionnels en entreprise, paramétrage de la sécurité du BIOS et résolution de tickets réseau.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">4. Création de sites web professionnels</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Déploiement de sites vitrines sur mesure avec gestion fine du serveur Apache (.htaccess), optimisation de la vitesse de chargement et sécurisation HTTPS.</p>
+<!-- /wp:paragraph -->
+]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>13</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-20 10:45:00]]></wp:post_date>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_status><![CDATA[publish]]></wp:post_status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:post_name><![CDATA[projets]]></wp:post_name>
+	</item>
+
+	<!-- PAGE 5 : EASYBOOK SOLUTIONS (Page Enfant de Projets -> Parent ID 13 ! Conforme slide 46) -->
+	<item>
+		<title>EasyBook Solutions</title>
+		<link>https://alexkla1.wordpress.com/projets/easybook/</link>
+		<pubDate>Fri, 20 Nov 2026 11:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[alexandre]]></dc:creator>
+		<guid isPermaLink="false">https://alexkla1.wordpress.com/?page_id=14</guid>
+		<description></description>
+		<content:encoded><![CDATA[
+<!-- wp:paragraph -->
+<p><em>Cette page est une page enfant rattachée à la section « Projets » (Organisation hiérarchique conforme aux consignes SAÉ 1.4).</em></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Présentation détaillée du projet EasyBook Solutions</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p><strong>EasyBook Solutions</strong> est une application SaaS B2B conçue pour automatiser entièrement la réservation en ligne et la logistique des entreprises de loisirs (en particulier les Escape Games Apéro).</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Défis techniques &amp; Réseau</h3>
+<!-- /wp:heading -->
+<!-- wp:list -->
+<ul class="wp-block-list">
+<li><strong>Gestion de stock matériel temporisé :</strong> Blocage automatique d'un stock physique (glacières de jeu) avec un délai de battement de 24h pour le retour et la désinfection.</li>
+<li><strong>Intégration bancaire :</strong> Connexion sécurisée avec Stripe pour le paiement d'acomptes et la gestion d'empreintes bancaires de caution.</li>
+<li><strong>Hébergement et haute disponibilité :</strong> Déploiement sur serveur web Apache sous Linux avec configuration des directives .htaccess, gestion des zones DNS et certificats SSL Let's Encrypt.</li>
+</ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Témoignage client</h3>
+<!-- /wp:heading -->
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><p>« Tout roule de mon côté, les gens réservent sans soucis et adorent le nouveau parcours. C’est bien plus fluide et pratique pour eux ! »</p><cite>— Florent, Gérant d'Escape Game Apéro Limoges</cite></blockquote>
+<!-- /wp:quote -->
+]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>14</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-20 11:00:00]]></wp:post_date>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_status><![CDATA[publish]]></wp:post_status>
+		<wp:post_parent>13</wp:post_parent>
+		<wp:post_name><![CDATA[easybook-solutions]]></wp:post_name>
+	</item>
+
+	<!-- PAGE 6 : COMPÉTENCES -->
+	<item>
+		<title>Compétences</title>
+		<link>https://alexkla1.wordpress.com/competences/</link>
+		<pubDate>Fri, 20 Nov 2026 11:15:00 +0000</pubDate>
+		<dc:creator><![CDATA[alexandre]]></dc:creator>
+		<guid isPermaLink="false">https://alexkla1.wordpress.com/?page_id=15</guid>
+		<description></description>
+		<content:encoded><![CDATA[
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Réseaux &amp; Télécommunications</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>• Maîtrise des concepts fondamentaux : Modèle OSI, pile TCP/IP, encapsulation des paquets.<br>
+• Adressage et sous-réseaux IPv4 et IPv6, calcul de masques CIDR.<br>
+• Configuration d'équipements actifs : commutateurs Ethernet (VLAN 802.1Q), routeurs, tables de routage statique et dynamique.<br>
+• Sécurisation réseau : filtrage de paquets, pare-feux, NAT/PAT.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Systèmes d'exploitation &amp; Serveurs</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>• Administration Linux : Debian, Ubuntu Server (gestion des services systemd, permissions POSIX, arborescence Unix).<br>
+• Serveurs web : Installation et durcissement d'Apache et Nginx, gestion des modules de réécriture (mod_rewrite).<br>
+• DNS et Sécurité Web : Gestion de zones DNS (A, CNAME, MX), génération et renouvellement de certificats SSL/TLS HTTPS.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Développement &amp; Méthodes</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>• Outils de versionnement : Maîtrise quotidienne de Git et GitHub (branches, commits, remotes, déploiement).<br>
+• Développement Web : HTML5, CSS3 responsive, intégration d'APIs REST.<br>
+• Automatisation : Création de scénarios automatisés via n8n et scripts Bash.</p>
+<!-- /wp:paragraph -->
+]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>15</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-20 11:15:00]]></wp:post_date>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_status><![CDATA[publish]]></wp:post_status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:post_name><![CDATA[competences]]></wp:post_name>
+	</item>
+
+	<!-- PAGE 7 : CONTACT -->
+	<item>
+		<title>Contact</title>
+		<link>https://alexkla1.wordpress.com/contact/</link>
+		<pubDate>Fri, 20 Nov 2026 11:30:00 +0000</pubDate>
+		<dc:creator><![CDATA[alexandre]]></dc:creator>
+		<guid isPermaLink="false">https://alexkla1.wordpress.com/?page_id=16</guid>
+		<description></description>
+		<content:encoded><![CDATA[
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Mes Coordonnées</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p><strong>Alexandre Kaddache</strong><br>
+Ivry-sur-Seine (94200)<br>
+Email : <a href="mailto:alexandre@kaddache.com">alexandre@kaddache.com</a><br>
+Téléphone : <a href="tel:+33670038944">06 70 03 89 44</a><br>
+GitHub : <a href="https://github.com/alexandrekaddache">https://github.com/alexandrekaddache</a><br>
+LinkedIn : <a href="https://www.linkedin.com/in/alexandre-kaddache-01710137a/">https://www.linkedin.com/in/alexandre-kaddache-01710137a/</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Formulaire de contact</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p><a href="mailto:alexandre@kaddache.com?subject=Contact%20depuis%20mon%20portfolio">M’écrire par e-mail</a></p>
+<!-- /wp:paragraph -->
+]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>16</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-20 11:30:00]]></wp:post_date>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_status><![CDATA[publish]]></wp:post_status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:post_name><![CDATA[contact]]></wp:post_name>
+	</item>
+
+	<!-- PAGE 8 : MENTIONS LÉGALES -->
+	<item>
+		<title>Mentions Légales &amp; Confidentialité</title>
+		<link>https://alexkla1.wordpress.com/mentions-legales/</link>
+		<pubDate>Fri, 20 Nov 2026 11:45:00 +0000</pubDate>
+		<dc:creator><![CDATA[alexandre]]></dc:creator>
+		<guid isPermaLink="false">https://alexkla1.wordpress.com/?page_id=17</guid>
+		<description></description>
+		<content:encoded><![CDATA[
+<!-- wp:paragraph -->
+<p><strong>Éditeur du site :</strong> Alexandre Kaddache, étudiant en 1re année de BUT Réseaux &amp; Télécommunications à l'IUT de Créteil-Vitry (UPEC), résidant au Ivry-sur-Seine (94200). Contact : alexandre@kaddache.com / 06 70 03 89 44.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><strong>Cadre pédagogique :</strong> Ce site web a été conçu dans le cadre du projet académique SAÉ 1.4 (« Se présenter sur Internet ») dispensé au sein du département Réseaux &amp; Télécommunications de l'IUT de Créteil-Vitry.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><strong>Hébergement :</strong> Ce site est hébergé via GitHub Pages (GitHub Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, USA) et WordPress.com (Automattic Inc.).</p>
+<!-- /wp:paragraph -->
+]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>17</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-20 11:45:00]]></wp:post_date>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_status><![CDATA[publish]]></wp:post_status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:post_name><![CDATA[mentions-legales]]></wp:post_name>
+	</item>
+
+	<!-- ARTICLE 1 (Conforme slide 42-43) -->
+	<item>
+		<title>Pourquoi j’ai choisi le BUT Réseaux &amp; Télécommunication</title>
+		<link>https://alexkla1.wordpress.com/2026/11/20/pourquoi-but-rt/</link>
+		<pubDate>Fri, 20 Nov 2026 12:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[alexandre]]></dc:creator>
+		<guid isPermaLink="false">https://alexkla1.wordpress.com/?p=21</guid>
+		<description></description>
+		<content:encoded><![CDATA[
+<!-- wp:paragraph -->
+<p>En rejoignant le <strong>BUT Réseaux &amp; Télécommunications à l’IUT de Créteil-Vitry</strong>, je voulais approfondir le fonctionnement concret des infrastructures réseau, des systèmes Linux et des télécommunications.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Ce qui me passionne avant tout, c'est de comprendre l'envers du décor : comment circulent réellement les flux de données, comment configurer un routage réseau optimal, et comment administrer des serveurs Linux fiables et sécurisés.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Ayant déjà vécu <strong>une année complète aux États-Unis (Miami)</strong> et étant bilingue en anglais, j’ai également choisi cette formation avec l’objectif affirmé d’intégrer un <strong>programme d’échange à l’étranger</strong> durant mon cursus, afin d'évoluer dans un environnement technologique international avant d'entamer mon alternance dès la 2e année.</p>
+<!-- /wp:paragraph -->
+]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>21</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-20 12:00:00]]></wp:post_date>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_status><![CDATA[publish]]></wp:post_status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:post_name><![CDATA[pourquoi-jai-choisi-le-but-reseaux-telecommunication]]></wp:post_name>
+		<category domain="category" nicename="formation-rt"><![CDATA[Formation R&T]]></category>
+		<category domain="post_tag" nicename="but-rt"><![CDATA[BUT RT]]></category>
+		<category domain="post_tag" nicename="upec"><![CDATA[UPEC]]></category>
+		<category domain="post_tag" nicename="formation-rt"><![CDATA[Formation RT]]></category>
+	</item>
+
+	<!-- ARTICLE 2 (Conforme slide 42-43) -->
+	<item>
+		<title>De mon homelab à mon premier SaaS : comment j’ai appris l’administration système en autodidacte</title>
+		<link>https://alexkla1.wordpress.com/2026/11/22/homelab-vers-saas/</link>
+		<pubDate>Sun, 22 Nov 2026 14:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[alexandre]]></dc:creator>
+		<guid isPermaLink="false">https://alexkla1.wordpress.com/?p=22</guid>
+		<description></description>
+		<content:encoded><![CDATA[
+<!-- wp:paragraph -->
+<p>L'informatique ne s'apprend jamais aussi bien que lorsqu'on met les mains dans le cambouis. Mon aventure a commencé avec un simple ordinateur recyclé en <strong>serveur domestique (homelab) sous Debian</strong>, dédié au streaming multimédia (Plex) et au partage de fichiers sur réseau local.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Cette curiosité d'enfance s'est muée en rigueur professionnelle avec le lancement d'<strong>EasyBook Solutions</strong>, ma plateforme SaaS B2B de réservation en ligne pour les commerces de loisirs. Aujourd'hui, 4 clients professionnels ont été signés ce mois-ci.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Gérer de vrais clients signifie maîtriser l'administration de serveurs web Apache et Nginx sous Linux, sécuriser les flux en HTTPS, gérer les zones DNS et assurer la haute disponibilité. C'est exactement cette passerelle entre pratique autodidacte et théorie universitaire qui enrichit mon parcours en BUT R&amp;T.</p>
+<!-- /wp:paragraph -->
+]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>22</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-22 14:00:00]]></wp:post_date>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_status><![CDATA[publish]]></wp:post_status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:post_name><![CDATA[de-mon-homelab-a-mon-premier-saas]]></wp:post_name>
+		<category domain="category" nicename="systemes-reseaux"><![CDATA[Systèmes & Réseaux]]></category>
+		<category domain="post_tag" nicename="linux"><![CDATA[Linux]]></category>
+		<category domain="post_tag" nicename="homelab"><![CDATA[Homelab]]></category>
+		<category domain="post_tag" nicename="apache"><![CDATA[Apache]]></category>
+		<category domain="post_tag" nicename="saas"><![CDATA[SaaS]]></category>
+	</item>
+
+</channel>
+</rss>
